@@ -60,7 +60,6 @@ npm or yarn
 
 Steps
 # Clone the repository
-git clone https://github.com/your-username/ai-content-creation.git
 
 # Navigate to the project folder
 cd ai-content-creation
